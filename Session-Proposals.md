@@ -1,4 +1,4 @@
-This page is for proposing and/or editing sessions. The sections are split up by language used and sessions should be listed chronologically, from soonest to latest.
+This page is for proposing and/or editing sessions. The sections are split up by language used.
 
 To be consistent, it would be nice to have it in the following format (as suggested by @mbonsma):
 
@@ -9,11 +9,6 @@ To be consistent, it would be nice to have it in the following format (as sugges
 
 # Python
 
-**Topic:** Beginner's guide to Python  
-**Presenter:** Charles @cczhu  
-**Dates:** ?  
-**Length:** Code-along (1hr)  
-  
 **Topic:** Creating versatile plots in Python - matplotlib  
 **Presenter:** Ricardo @ricardoharripaul  
 **Dates:** TBA  
