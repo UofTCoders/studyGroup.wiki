@@ -19,6 +19,11 @@ To be consistent, it would be nice to have it in the following format (as sugges
 **Dates:** TBA (not July 9)  
 **Length:** Lightning demo (5-10 min)  
 
+**Topic:** Why you should use IPython (notebook) instead of Python (interactively)
+**Presenter:** Elliott Sales de Andrade (@QuLogic)
+**Dates:** TBA
+**Length:** Lightning demo (5-10 min)
+
 # R
 
 **Topic:** Introduction to R  
