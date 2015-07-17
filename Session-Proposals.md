@@ -53,7 +53,7 @@ To be consistent, it would be nice to have it in the following format (as sugges
 **Dates:** TBA  
 **Length:** TBA  
 
-**Topic:** Versatile academic writing from the command line / Pendoc / ??
+**Topic:** Versatile academic writing from the command line / Pendoc / ??   
 **Presenter:** Andrew (@adunning)  
 **Dates:** TBA  
 **Length:** TBA  
