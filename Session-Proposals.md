@@ -48,3 +48,7 @@ To be consistent, it would be nice to have it in the following format (as sugges
 **Dates:** TBA  
 **Length:** TBA  
 
+**Topic:** Web design
+**Presenter:** Andrew (@adunning)
+**Dates:** TBA  
+**Length:** TBA  
