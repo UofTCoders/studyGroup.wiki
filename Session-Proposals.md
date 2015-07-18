@@ -67,3 +67,9 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Presenter:** Andrew (@adunning)
 * **Dates:** TBA (any time July/early August, or the fall)
 * **Length:** 30 mins (could be longer or shorter: might be interesting to combine with a session on `make`)
+
+## Careers outside academia    
+It would be great to have a series of short presenters on their research careers outside academia   
+* **Presenters:** James, Abby (@acabunoc), others?    
+* **Dates:** TBA 
+* **Length:** ~15-20 minutes each with questions?   
