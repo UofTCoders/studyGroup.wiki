@@ -50,12 +50,12 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Dates:** TBA
 * **Length:** TBA
 
-## Web design
+## Web design (this could be an entire series: what scope are people looking for?)
 * **Presenter:** Andrew (@adunning)
 * **Dates:** TBA
 * **Length:** TBA
 
-## Versatile academic writing from the command line / Pandoc / ?? 
+## Versatile academic writing from the command line with Pandoc
 * **Presenter:** Andrew (@adunning)
-* **Dates:** TBA
-* **Length:** TBA
+* **Dates:** TBA (any time July/early August, or the fall)
+* **Length:** 1 hr
