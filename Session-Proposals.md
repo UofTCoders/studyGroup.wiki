@@ -27,17 +27,6 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Length:** Lightning demo (5-10 min)
 
 # R
-
-## Introduction to R
-* **Presenter:** @lwjohnst86 or @lannajin
-* **Dates:** Mid-to-late July (@lwjohnst86), anytime August (either)
-* **Length:** Code-along (1hr)
-
-## Data wrangling in R using dplyr and tidyr
-* **Presenter:** @lwjohnst86
-* **Dates:** Aug. or Sept. (TBA)
-* **Length:** Code-along (1hr)
-
 ## Visualizing data in R using ggplot2
 * **Presenter:** @lwjohnst86 (? others?)
 * **Dates:** TBA
