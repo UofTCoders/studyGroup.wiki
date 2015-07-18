@@ -24,7 +24,13 @@ To be consistent, it would be nice to have it in the following format (as sugges
 ## Why you should use IPython (notebook) instead of Python (interactively)
 * **Presenter:** Elliott Sales de Andrade (@QuLogic)
 * **Dates:** TBA
-* **Length:** Lightning demo (5-10 min)
+* **Length:** Lightning demo (5-10 min)    
+
+## Unit testing in Python
+* **Presenter:** Andre Erler (@aerler)   
+* **Dates:** TBA
+* **Length:** Code-along (1 hr)
+
 
 # R
 ## Visualizing data in R using ggplot2
