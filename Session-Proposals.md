@@ -58,4 +58,4 @@ To be consistent, it would be nice to have it in the following format (as sugges
 ## Versatile academic writing from the command line with Pandoc
 * **Presenter:** Andrew (@adunning)
 * **Dates:** TBA (any time July/early August, or the fall)
-* **Length:** 1 hr
+* **Length:** 30 mins (could be longer or shorter: might be interesting to combine with a session on `make`)
