@@ -33,8 +33,8 @@ To be consistent, it would be nice to have it in the following format (as sugges
 
 
 # R
-## Visualizing data in R using ggplot2
-* **Presenter:** @lwjohnst86 (? others?)
+## Visualizing data in R using ggplot2 (or lattice maybe?)
+* **Presenter:** @lwjohnst86 (? others who know lattice? Could do half ggplot, half lattice?)
 * **Dates:** TBA
 * **Length:** Code-along (1hr)
 
