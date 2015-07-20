@@ -47,7 +47,8 @@ To be consistent, it would be nice to have it in the following format (as sugges
 # Clojure
 
 ## Intro to Clojure
-* **Presenter:** James    
+Basics of functional programming, Clojure, and EDN format.
+* **Presenter:** James A. Overton (@jamesaoverton)
 * **Dates:** TBA   
 * **Length:** Code-along (1hr)
 
@@ -70,6 +71,6 @@ To be consistent, it would be nice to have it in the following format (as sugges
 
 ## Careers outside academia    
 It would be great to have a series of short presenters on their research careers outside academia   
-* **Presenters:** James, Abby (@acabunoc), others?    
+* **Presenters:** James (@jamesaoverton), Abby (@acabunoc), others?    
 * **Dates:** TBA 
 * **Length:** ~15-20 minutes each with questions?   
