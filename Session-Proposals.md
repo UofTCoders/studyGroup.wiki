@@ -43,6 +43,25 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Dates:** July 30, August 20, August 27   
 * **Length:** Code-along (1hr)
 
+# Web
+
+## Web design
+This could be an entire series: what scope are people looking for?
+* **Presenter:** Andrew (@adunning)
+* **Dates:** TBA
+* **Length:** TBA
+
+## Web APIs: HTTP, REST, JSON
+Overview with examples using command-line tools and Python.
+* **Presenter:** James A. Overton (@jamesaoverton)
+* **Dates:** TBA   
+* **Length:** Code-along (1hr)
+
+## Linked Data and Ontologies
+Better data sharing and integration using linked data (aka semantic web) tools.
+* **Presenter:** James A. Overton (@jamesaoverton)  
+* **Dates:** TBA   
+* **Length:** Code-along (1hr)
 
 # Clojure
 
@@ -56,11 +75,6 @@ Basics of functional programming, Clojure, and EDN format.
 
 ## Phylogenomics / de novo transcriptome assembly / BLAST and variant tools / sequence alignment / building gene trees
 * **Presenter:** Matt @MattStata
-* **Dates:** TBA
-* **Length:** TBA
-
-## Web design (this could be an entire series: what scope are people looking for?)
-* **Presenter:** Andrew (@adunning)
 * **Dates:** TBA
 * **Length:** TBA
 
