@@ -72,7 +72,7 @@ Processing data with Unix powertools: find, grep, sed, awk, Make, Bash, etc.
 * **Length:** Code-along (1hr)
 
 ## Virtual Machines
-Reproducible computing using Vagrant, Docker, and Ansible.
+Reproducible computing on your laptop and in the cloud: Vagrant, Docker, Amazon EC2, and Ansible.
 * **Presenter:** James A. Overton (@jamesaoverton)
 * **Dates:** TBA   
 * **Length:** Code-along (1hr)
