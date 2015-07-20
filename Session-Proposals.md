@@ -31,8 +31,8 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Dates:** TBA
 * **Length:** Code-along (1 hr)
 
-
 # R
+
 ## Visualizing data in R using ggplot2 (or lattice maybe?)
 * **Presenter:** @lwjohnst86 (? others who know lattice? Could do half ggplot, half lattice?)
 * **Dates:** TBA
@@ -63,6 +63,20 @@ Better data sharing and integration using linked data (aka semantic web) tools.
 * **Dates:** TBA   
 * **Length:** Code-along (1hr)
 
+# Unix
+
+## Unix Pipelines
+Processing data with Unix powertools: find, grep, sed, awk, Make, Bash, etc.
+* **Presenter:** James A. Overton (@jamesaoverton)
+* **Dates:** TBA   
+* **Length:** Code-along (1hr)
+
+## Virtual Machines
+Reproducible computing using Vagrant, Docker, and Ansible.
+* **Presenter:** James A. Overton (@jamesaoverton)
+* **Dates:** TBA   
+* **Length:** Code-along (1hr)
+
 # Clojure
 
 ## Intro to Clojure
@@ -87,4 +101,4 @@ Basics of functional programming, Clojure, and EDN format.
 It would be great to have a series of short presenters on their research careers outside academia   
 * **Presenters:** James (@jamesaoverton), Abby (@acabunoc), others?    
 * **Dates:** TBA 
-* **Length:** ~15-20 minutes each with questions?   
+* **Length:** ~15-20 minutes each with questions?
