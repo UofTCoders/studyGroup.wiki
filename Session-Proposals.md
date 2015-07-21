@@ -38,6 +38,11 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Dates:** TBA
 * **Length:** Code-along (1hr)
 
+## Making your own R package
+* **Presenter:** @lwjohnst86
+* **Dates:** TBA
+* **Length:** Code-along (1hr)
+
 ## R Shiny   
 * **Presenter:** Lanna @lannajin
 * **Dates:** July 30, August 20, August 27   
