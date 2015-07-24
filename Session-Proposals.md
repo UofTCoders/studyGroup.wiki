@@ -2,10 +2,12 @@ This page is for proposing and/or editing sessions. The sections are split up by
 
 To be consistent, it would be nice to have it in the following format (as suggested by @mbonsma):
 
-    ## Topic title
-    * **Presenter:**
-    * **Dates:**
-    * **Length:**
+```
+## Topic title
+* **Presenter:**
+* **Dates:**
+* **Length:**
+```
 
 -----
 
