@@ -104,6 +104,12 @@ Basics of functional programming, Clojure, and EDN format.
 * **Dates:** TBA (any time July/early August, or the fall)
 * **Length:** 30 mins (could be longer or shorter: might be interesting to combine with a session on `make`)
 
+## Make your own blog using Git, GitHub Pages, Jekyll, and Markdown!
+It's free, too!
+* **Presenter:** Luke @lwjohnst86 or others familiar with this? Elliott @QuLogic?
+* **Dates:** TBA
+* **Length:** TBA
+
 ## Careers outside academia    
 It would be great to have a series of short presenters on their research careers outside academia   
 * **Presenters:** James (@jamesaoverton), Abby (@acabunoc), others?    
