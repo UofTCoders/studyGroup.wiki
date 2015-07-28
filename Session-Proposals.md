@@ -94,6 +94,11 @@ Basics of functional programming, Clojure, and EDN format.
 
 # Misc
 
+## Databases for everyone!   
+* **Presenters:** Lina (@linamnt) - sqlite through python; Elliot (@QuLogic) - Pandas, others?   
+* **Dates:** TBA
+* **Length:** Coding lightning demos (5-15 min each)   
+
 ## Phylogenomics / de novo transcriptome assembly / BLAST and variant tools / sequence alignment / building gene trees
 * **Presenter:** Matt @MattStata
 * **Dates:** TBA
