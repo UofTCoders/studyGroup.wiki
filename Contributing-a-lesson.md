@@ -14,9 +14,10 @@ For those unfamiliar with GitHub or git, here's a step-by-step guide to contribu
 4. Add the original Study Group repo using this command:
   ```
   git remote add upstream https://github.com/UofTCoders/studyGroup.git
+  git fetch upstream
   ```
 
-5. Create a new folder in the lessons folder of `studyGroup` on your computer, naming it appropriately (without spaces) to the lesson you are planning on teaching.
+5. Create a new folder in the `lessons` folder of `studyGroup` on your computer, naming it appropriately (without spaces) to the lesson you are planning on teaching.
 6. Create a (preferably) [Markdown](https://help.github.com/articles/markdown-basics/) file (`.md`) or just a plain text file (`.txt`) of your lesson plan. The reason it should be Markdown or plain text is because GitHub renders the Markdown file into HTML so it's nicer to read on the site and for others. So please... use Markdown.
 7. Save the new file in the git history:
   ```
