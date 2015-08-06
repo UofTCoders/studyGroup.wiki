@@ -45,6 +45,11 @@ To be consistent, it would be nice to have it in the following format (as sugges
 * **Dates:** TBA
 * **Length:** Code-along (1hr)
 
+## Introduction to the base statistics in R
+* **Presenter:**
+* **Dates:** TBA
+* **Length:** Code-along (1hr)
+
 # Web
 
 ## Web design
@@ -110,8 +115,13 @@ It's free, too!
 * **Dates:** TBA
 * **Length:** TBA
 
-## Careers outside academia    
-It would be great to have a series of short presenters on their research careers outside academia   
-* **Presenters:** James (@jamesaoverton), Abby (@acabunoc), others?    
+## Careers outside academia
+It would be great to have a series of short presenters on their research careers outside academia
+* **Presenters:** James (@jamesaoverton), Abby (@acabunoc), others?
 * **Dates:** TBA 
 * **Length:** ~15-20 minutes each with questions?
+
+## Lightning demos: How people made their most recent graph
+* **Presenter:**
+* **Dates:** TBA
+* **Length:** Lightning demos (5-10 min each: 5 people total?)
