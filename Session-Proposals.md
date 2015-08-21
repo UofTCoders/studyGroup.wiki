@@ -125,3 +125,8 @@ It would be great to have a series of short presenters on their research careers
 * **Presenter:**
 * **Dates:** TBA
 * **Length:** Lightning demos (5-10 min each: 5 people total?)
+
+## Lightning demos: Useful general purpose functions people created (R or Python)
+* **Presenter:**
+* **Dates:** TBA
+* **Length:** Lightning demos (5-10 min each: 5 people total?)
