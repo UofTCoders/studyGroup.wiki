@@ -31,6 +31,28 @@ For those unfamiliar with GitHub or git, here's a step-by-step guide to contribu
   ```
 9. Submit a Pull Request *from* your GitHub account *into* the UofTCoders. Check [the GitHub help on Pull Requests](https://help.github.com/articles/using-pull-requests/)
 
+**Note**: For those wanting to contribute regularly or who edit their repositories often, it's best to create a new branch for each PR you make.  For example, if you want to clean up some bits of the repo, you can follow a workflow such as this:
+
+```
+## Good to name the branch to reflect what you are doing.
+git checkout -b cleaningUp 
+## Make edits/changes/cleaning up
+git add files-changed
+git commit
+git push origin cleaningUp
+```
+
+You can now make a pull request **of the `cleaningUp` branch**.  Once the pull request has been completed, you can delete the now old branch via:
+
+```
+git checkout gh-pages ## Move back to main branch
+git branch --delete cleaningUp
+## If you want to delete the remote branch too do:
+git push origin --delete cleaningUp
+## Update your main branch from the new upstream branch
+git pull upstream gh-pages
+```
+
 # Questions and Answers #
 
 We can develop this as we get questions.
