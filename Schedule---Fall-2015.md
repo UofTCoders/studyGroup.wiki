@@ -60,7 +60,7 @@ Coworking session
 
 ### Week of Dec 7-11
 
-Topic: Unix pipelines
+Topic: Unix pipelines  
 Presenter: James A. Overton (@jamesaoverton)  
 Level: beginner?
 
