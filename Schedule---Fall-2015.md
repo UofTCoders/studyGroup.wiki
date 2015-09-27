@@ -6,64 +6,64 @@ Topic: Intro to Git
 Presenter: Luke Johnston (@lwjohnst86)  
 Level: beginner
 
-### Week of Sept 28-Oct 2
+### October 1
 
 Topic: More on Git  
 Presenter: Elliott Sales de Andrade (@QuLogic)  
 Level: intermediate
 
-### Week of Oct 5-9
+### October 8
 
 Coworking session
 
-### Week of Oct 12-16
+### October 15
 
 Topic: Basic stats  
 Presenter: Lindsay Coome   
 Level: beginner
 
-### Week of Oct 19-23
+### October 22
 
 Coworking session
 
-### Week of Oct 26-30
+### October 29
 
 Topic: Intro to Python  
 Presenter: Charles Zhu (@cczhu)  
 Level: beginner
 
-### Week of Nov 2-6
+### November 5
 
 Topic: Python lightning demos  
 Presenters: Ricardo Harripaul, Madeleine Bonsma, Andre Erler, Elliott Sales de Andrade, other volunteers  
 Level: intermediate-advanced
 
-### Week of Nov 9-13
+### November 12
 
 Coworking session
 
-### Week of Nov 16-20
+### November 19
 
 Topic: Intro to R  
 Presenter:  Lanna Jin (@lannajin) or Luke Johnston (@lwjohnst86)  
 Level: beginner
 
-### Week of Nov 23-27
+### November 26
 
 Topic: Plotting in R or other advanced R topic  
 Presenter: Lanna Jin or Luke Johnston or other volunteer  
 Level: intermediate-advanced
 
-### Week of Nov 30-Dec 4
+### December 3
 
 Coworking session
 
-### Week of Dec 7-11
+### December 10
 
 Topic: Unix pipelines  
 Presenter: James A. Overton (@jamesaoverton)  
 Level: beginner?
 
-### Week of Dec 14-18
+### December 17
 
 End-of-term party!
