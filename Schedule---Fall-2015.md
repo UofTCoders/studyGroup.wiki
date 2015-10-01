@@ -50,8 +50,8 @@ Level: beginner
 
 ### November 26
 
-Topic: Intro to ggplot in R 
-Presenter: Sarah Meister (@thesarahmeister)
+Topic: Intro to ggplot in R   
+Presenter: Sarah Meister (@thesarahmeister)    
 Level: intermediate-advanced
 
 ### December 3
