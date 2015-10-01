@@ -45,13 +45,13 @@ Coworking session
 ### November 19
 
 Topic: Intro to R  
-Presenter:  Lanna Jin (@lannajin) or Luke Johnston (@lwjohnst86)  
+Presenter:  Luke Johnston (@lwjohnst86)  
 Level: beginner
 
 ### November 26
 
-Topic: Plotting in R or other advanced R topic  
-Presenter: Lanna Jin or Luke Johnston or other volunteer  
+Topic: Intro to ggplot in R 
+Presenter: Sarah Meister (@thesarahmeister)
 Level: intermediate-advanced
 
 ### December 3
