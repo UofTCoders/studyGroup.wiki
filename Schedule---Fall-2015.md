@@ -35,7 +35,7 @@ Level: beginner
 ### November 5
 
 Topic: Python lightning demos  
-Presenters: Ricardo Harripaul, Madeleine Bonsma, Andre Erler, Elliott Sales de Andrade, other volunteers  
+Presenters: Ricardo Harripaul (@ricardoharripaul), Madeleine Bonsma (@mbonsma), Andre Erler (@aerler), Elliott Sales de Andrade (@QuLogic), Colin (@thephoeron), other volunteers  
 Level: intermediate-advanced
 
 ### November 12
