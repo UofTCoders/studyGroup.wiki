@@ -22,15 +22,15 @@ Topic: Basic stats
 Presenter: Lindsay Coome   
 Level: beginner
 
-### October 22
+### October 22   
 
-Coworking session
+Topic: Intro to Python   
+Presenter: Madeleine Bonsma (@mbonsma)  
+Level: beginner   
 
 ### October 29
 
-Topic: Intro to Python  
-Presenter: Charles Zhu (@cczhu)  
-Level: beginner
+Coworking session   
 
 ### November 5
 
