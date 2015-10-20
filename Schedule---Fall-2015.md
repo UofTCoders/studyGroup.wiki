@@ -61,7 +61,7 @@ Coworking session
 ### December 10
 
 Topic: Unix pipelines  
-Presenter: James A. Overton (@jamesaoverton)  
+Presenter: James A. Overton (@jamesaoverton) or possibly Chad Gu    
 Level: beginner?
 
 ### December 17
