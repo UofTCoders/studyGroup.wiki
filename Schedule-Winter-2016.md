@@ -4,7 +4,7 @@ This page is the tentative schedule of events for Winter 2016.
 
 Topic: Intro to Ruby  
 Presenter: Jenna   
-Level: beginner   
+Level: Beginner   
 
 ### January 21   
 
@@ -45,13 +45,13 @@ Coworking session
 ### March 10   
 
 Topic: LaTeX   
-Presenter: ??
+Presenter: ??   
 Level: Beginner   
 
 ### March 17   
 
 Topic: Journal club: Reproducible computational research    
-Presenter: ?? Derek? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
+Presenter: Derek (@derekhoward) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
 Level: Beginner    
 
 ### March 24   
@@ -61,7 +61,7 @@ Coworking session
 ### March 31   
 
 Topic: Advanced topics in Git – the lowdown on branching?   
-Presenter: ??
+Presenter: Luke (@lwjohnst86)   
 Level: Advanced
 
 ### April 7   
@@ -74,12 +74,12 @@ Topic: Web design with Jekyll/Github Pages
 Presenter: ??   
 Level: Beginner   
 
-### April 21
+### April 21   
 
 Coworking session   
 
 ### April 28   
 
 Topic: Intro to Pandas   
-Presenter: Derek? Dano? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/57)   
+Presenter: Dano? (@jdpigeon) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/57)   
 Level: Beginner   
