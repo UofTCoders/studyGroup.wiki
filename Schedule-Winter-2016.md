@@ -76,7 +76,7 @@ Level: Beginner
 
 ### April 21   
 
-Coworking session   
+Election for next executive team?     
 
 ### April 28   
 
