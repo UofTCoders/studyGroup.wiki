@@ -29,7 +29,7 @@ Coworking session
 ### February 18   
 
 Topic: The ‘class’ structure in Python  
-Presenter: ??   
+Presenter: Lina (@linamnt)      
 Level: intermediate / advanced   
 
 ### February 25   
