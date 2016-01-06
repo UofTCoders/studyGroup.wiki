@@ -1,0 +1,85 @@
+This page is the tentative schedule of events for Winter 2016.
+
+### January 14
+
+Topic: Intro to Ruby  
+Presenter: Jenna   
+Level: beginner   
+
+### January 21   
+
+Coworking session   
+
+### January 28   
+
+Topic: Debugging in R studio      
+Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/41) from Study Group lesson bank   
+Level: intermediate    
+
+### February 4   
+
+Topic: High performance loops in R   
+Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/18) from Study Group lesson bank   
+Level: intermediate / advanced    
+
+### February 11   
+
+Coworking session   
+
+### February 18   
+
+Topic: The ‘class’ structure in Python  
+Presenter: ??   
+Level: intermediate / advanced   
+
+### February 25   
+
+Topic: Building packages in Python   
+Presenter: ?? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/29) from Study Group lesson bank   
+Level: intermediate / advanced    
+
+### March 3
+
+Coworking session
+
+### March 10   
+
+Topic: LaTeX   
+Presenter: ??
+Level: Beginner   
+
+### March 17   
+
+Topic: Journal club: Reproducible computational research    
+Presenter: ?? Derek? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
+Level: Beginner    
+
+### March 24   
+
+Coworking session   
+
+### March 31   
+
+Topic: Advanced topics in Git – the lowdown on branching?   
+Presenter: ??
+Level: Advanced
+
+### April 7   
+
+Coworking session   
+
+### April 14   
+
+Topic: Web design with Jekyll/Github Pages   
+Presenter: ??   
+Level: Beginner   
+
+### April 21
+
+Coworking session   
+
+### April 28   
+
+Topic: Intro to Pandas   
+Presenter: Derek? Dano? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/57)   
+Level: Beginner   
