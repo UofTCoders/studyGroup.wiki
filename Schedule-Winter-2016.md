@@ -35,7 +35,7 @@ Level: intermediate / advanced
 ### February 25   
 
 Topic: Building packages in Python   
-Presenter: ?? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/29) from Study Group lesson bank   
+Presenter: John (@jladan) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/29) from Study Group lesson bank   
 Level: intermediate / advanced    
 
 ### March 3
@@ -71,7 +71,7 @@ Coworking session
 ### April 14   
 
 Topic: Web design with Jekyll/Github Pages   
-Presenter: ??   
+Presenter: Dawn (@dcwalk)     
 Level: Beginner   
 
 ### April 21   
