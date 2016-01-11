@@ -8,29 +8,29 @@ Level: Beginner
 
 ### January 21   
 
-Coworking session   
+Topic: The ‘class’ structure in Python  
+Presenter: Lina (@linamnt)      
+Level: intermediate / advanced   
 
 ### January 28   
 
-Topic: Debugging in R studio      
-Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/41) from Study Group lesson bank   
-Level: intermediate    
+Coworking session   
 
 ### February 4   
+
+Topic: Debugging in R studio      
+Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/41) from Study Group lesson bank   
+Level: intermediate   
+
+### February 11   
 
 Topic: High performance loops in R   
 Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/18) from Study Group lesson bank   
 Level: intermediate / advanced    
 
-### February 11   
-
-Coworking session   
-
 ### February 18   
 
-Topic: The ‘class’ structure in Python  
-Presenter: Lina (@linamnt)      
-Level: intermediate / advanced   
+Coworking session   
 
 ### February 25   
 
