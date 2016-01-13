@@ -45,7 +45,7 @@ Coworking session
 ### March 10   
 
 Topic: LaTeX   
-Presenter: ??   
+Presenter: Curtis McCord    
 Level: Beginner   
 
 ### March 17   
