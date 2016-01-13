@@ -1,6 +1,10 @@
 For those unfamiliar with GitHub or git, here's a step-by-step guide to contributing to the `studyGroup` repository for making a lesson.
 
-# Step-by-step guide #
+## Before your lesson ##
+
+A week or more before your lesson, create an issue in the [`Events` repo](https://github.com/UofTCoders/Events/issues) describing your lesson. Click 'New Issue' in the top right corner to create an issue. [Here is an example](https://github.com/UofTCoders/Events/issues/19). Be sure to include the date, time, location, and any preparation that attendees should do before coming (such as downloading and installing software). Hint: when writing your issue description, click 'Preview' to see how your Markdown will look once you submit it. 
+
+## Adding your lesson to the group repository ##
 
 1. Fork the `studyGroup` into your GitHub account. See [this GitHub help for info on forking](https://help.github.com/articles/fork-a-repo/)
 2. After it is forked, `git clone` from your terminal or Git Bash your new forked version of `studyGroup` onto your computer *from your account*. If you want it on your Desktop do:
@@ -18,7 +22,15 @@ For those unfamiliar with GitHub or git, here's a step-by-step guide to contribu
   ```
 
 5. Create a new folder in the `lessons` folder of `studyGroup` on your computer, naming it appropriately (without spaces) to the lesson you are planning on teaching.
-6. Create a (preferably) [Markdown](https://help.github.com/articles/markdown-basics/) file (`.md`) or just a plain text file (`.txt`) of your lesson plan. The reason it should be Markdown or plain text is because GitHub renders the Markdown file into HTML so it's nicer to read on the site and for others. So please... use Markdown.
+6. Create a (preferably) [Markdown](https://help.github.com/articles/markdown-basics/) file (`.md`) or just a plain text file (`.txt`) of your lesson plan called `lesson.md` or `lesson.txt`. The reason it should be Markdown or plain text is because GitHub renders the Markdown file into HTML so it's nicer to read on the site and for others. So please... use Markdown. At the top of your `lesson.md` file, include the following lines of code in order to have your lesson displayed on our [shiny website](https://uoftcoders.github.io/studyGroup/lessons/):
+```
+---
+layout: page
+title: 'Your Lesson Title'
+visible: true
+---
+```
+[Here is an example lesson folder](https://github.com/UofTCoders/studyGroup/tree/gh-pages/lessons/python_basics).   
 7. Save the new file in the git history:
   ```
   git add ./lessons/yourlesson/lessonfile
