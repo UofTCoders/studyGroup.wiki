@@ -19,7 +19,7 @@ Coworking session
 ### February 4   
 
 Topic: Debugging in R studio      
-Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/41) from Study Group lesson bank   
+Presenter: Sarah (@thesarahmeister) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/41) from Study Group lesson bank   
 Level: intermediate   
 
 ### February 11   
@@ -51,7 +51,7 @@ Level: Beginner
 ### March 17   
 
 Topic: Journal club: Reproducible computational research    
-Presenter: Derek (@derekhoward) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
+Presenter: Jon? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
 Level: Beginner    
 
 ### March 24   
@@ -81,5 +81,5 @@ Election for next executive team?
 ### April 28   
 
 Topic: Intro to Pandas   
-Presenter: Dano? (@jdpigeon) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/57)   
+Presenter: Derek (@derekhoward) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/57)   
 Level: Beginner   
