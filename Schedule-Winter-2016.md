@@ -51,7 +51,7 @@ Level: Beginner
 ### March 17   
 
 Topic: Journal club: Reproducible computational research    
-Presenter: Jon? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
+Presenter: ?? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
 Level: Beginner    
 
 ### March 24   
