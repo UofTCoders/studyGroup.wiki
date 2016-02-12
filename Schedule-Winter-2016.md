@@ -25,7 +25,7 @@ Level: intermediate
 ### February 11   
 
 Topic: High performance loops in R   
-Presenter: ??  [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/18) from Study Group lesson bank   
+Presenter: Lina (@linamnt) [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/18) from Study Group lesson bank   
 Level: intermediate / advanced    
 
 ### February 18   
