@@ -51,7 +51,7 @@ Level: Beginner
 ### March 17   
 
 Topic: Journal club: Reproducible computational research    
-Presenter: ?? [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
+Presenter: Madeleine Bonsma [Lesson available](https://github.com/mozillascience/studyGroupLessons/issues/51)   
 [Code review notes](http://mozillascience.github.io/codeReview/review.html) from Mozilla    
 Level: Beginner    
 
