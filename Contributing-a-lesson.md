@@ -41,7 +41,7 @@ visible: true
   ```
   git push origin gh-pages
   ```
-9. Submit a Pull Request *from* your GitHub account *into* the UofTCoders. Check [the GitHub help on Pull Requests](https://help.github.com/articles/using-pull-requests/)
+9. Submit a Pull Request *from* your GitHub account *into* the UofTCoders. Check [the GitHub help on Pull Requests](https://help.github.com/articles/using-pull-requests/). Make sure the *base fork* is set to `UofTCoders/studyGroup` (and not to `mozillascience/studyGroup`). 
 
 **Note**: For those wanting to contribute regularly or who edit their repositories often, it's best to create a new branch for each PR you make.  For example, if you want to clean up some bits of the repo, you can follow a workflow such as this:
 
